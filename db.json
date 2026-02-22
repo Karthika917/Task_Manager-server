@@ -1,0 +1,11 @@
+{
+  "tasks": [
+    {
+      "id": "04dd",
+      "title": "Complete Redux-crud task",
+      "description": "Understand redux basics",
+      "status": "to-do",
+      "dueDate": "2026-02-23"
+    }
+  ]
+}
